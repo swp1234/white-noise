@@ -1,4 +1,4 @@
-const CACHE_NAME = 'white-noise-v3-harmony26';
+const CACHE_NAME = 'white-noise-v4-storycard';
 const urlsToCache = [
   './',
   './index.html',
