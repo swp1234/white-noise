@@ -93,7 +93,8 @@
     "stressCheck": "Stres testi",
     "pomodoroTimer": "Pomodoro zamanlayıcı",
     "hspTest": "HSP Testi",
-    "futureSelf": "Gelecekteki Ben"
+    "futureSelf": "Gelecekteki Ben",
+    "FutureSelfName": "10 Yıl Sonra"
   },
   "promo": {
     "detox": "Dijital Detoks ile Birlikte Kullan"
@@ -136,5 +137,8 @@
     "book2Desc": "Cal Newport • Beyaz gürültü ile dikkati koruma ve derin çalışma yöntemleri.",
     "readPill": "İncele ↗",
     "disclosure": "Satış ortaklığı bildirimi: DopaBrain, Amazon İş Ortağı olarak uygun alışverişlerden komisyon kazanır. Size ek maliyeti yoktur."
+  },
+  "accessibility": {
+    "skipMain": "İçeriğe geç"
   }
 }

@@ -93,7 +93,8 @@
     "stressCheck": "Teste de estresse",
     "pomodoroTimer": "Temporizador Pomodoro",
     "hspTest": "Teste HSP",
-    "futureSelf": "Meu eu futuro"
+    "futureSelf": "Meu eu futuro",
+    "FutureSelfName": "10 Anos no Futuro"
   },
   "promo": {
     "detox": "Usar junto com Detox Digital"
@@ -136,5 +137,8 @@
     "book2Desc": "Cal Newport • Estratégias de imersão cognitiva aliadas ao som ambiente.",
     "readPill": "Ver livro ↗",
     "disclosure": "Aviso de afiliação: como associado da Amazon, o DopaBrain ganha comissão por compras qualificadas, sem custo extra para você."
+  },
+  "accessibility": {
+    "skipMain": "Pular para o conteúdo"
   }
 }

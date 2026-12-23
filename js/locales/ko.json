@@ -93,7 +93,8 @@
     "stressCheck": "스트레스 체크",
     "pomodoroTimer": "뽀모도로 타이머",
     "hspTest": "HSP 감각 테스트",
-    "futureSelf": "미래의 나"
+    "futureSelf": "미래의 나",
+    "FutureSelfName": "10년 후의 나"
   },
   "promo": {
     "detox": "디지털 디톡스와 함께 사용하기"
@@ -136,5 +137,8 @@
     "book2Desc": "칼 뉴포트 · 산만한 환경 속에서 백색소음과 함께 몰입 상태를 유지하는 법.",
     "readPill": "도서 보기 ↗",
     "disclosure": "제휴 안내: 이 링크는 Amazon 제휴 링크이며, 구매 시 추가 비용 없이 DopaBrain이 수수료를 받습니다."
+  },
+  "accessibility": {
+    "skipMain": "본문으로 건너뛰기"
   }
 }

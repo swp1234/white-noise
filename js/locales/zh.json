@@ -93,7 +93,8 @@
     "stressCheck": "压力检测",
     "pomodoroTimer": "番茄钟",
     "hspTest": "HSP高敏感测试",
-    "futureSelf": "未来自我"
+    "futureSelf": "未来自我",
+    "FutureSelfName": "10年后的你"
   },
   "promo": {
     "detox": "与数字排毒配合使用"
@@ -136,5 +137,8 @@
     "book2Desc": "卡尔·纽波特 · 搭配白噪音隔离干扰、训练长时间心流专注的实操指南。",
     "readPill": "查看图书 ↗",
     "disclosure": "联盟链接说明：这些是 Amazon 联盟链接。您购买后 DopaBrain 会获得佣金，您无需支付额外费用。"
+  },
+  "accessibility": {
+    "skipMain": "跳到内容"
   }
 }

@@ -93,7 +93,8 @@
     "stressCheck": "ストレスチェック",
     "pomodoroTimer": "ポモドーロタイマー",
     "hspTest": "HSP診断",
-    "futureSelf": "未来の自分"
+    "futureSelf": "未来の自分",
+    "FutureSelfName": "10年後のあなた"
   },
   "promo": {
     "detox": "デジタルデトックスと一緒に使う"
@@ -136,5 +137,8 @@
     "book2Desc": "カル・ニューポート • 環境音を活用して深い集中状態に入る実践メソッド。",
     "readPill": "書籍を見る ↗",
     "disclosure": "アフィリエイト表記：Amazonアソシエイトリンクです。購入があるとDopaBrainが紹介料を受け取りますが、追加費用はかかりません。"
+  },
+  "accessibility": {
+    "skipMain": "コンテンツへスキップ"
   }
 }

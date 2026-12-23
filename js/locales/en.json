@@ -93,7 +93,8 @@
     "stressCheck": "Stress Check",
     "pomodoroTimer": "Pomodoro Timer",
     "hspTest": "HSP Test",
-    "futureSelf": "Future Self"
+    "futureSelf": "Future Self",
+    "FutureSelfName": "10 Years From Now"
   },
   "promo": {
     "detox": "Pair with Digital Detox"
@@ -136,5 +137,8 @@
     "book2Desc": "Cal Newport, Ph.D. • Building uninterrupted cognitive flow alongside ambient sound.",
     "readPill": "View Book ↗",
     "disclosure": "Affiliate disclosure: As an Amazon Associate, DopaBrain earns from qualifying purchases, at no extra cost to you."
+  },
+  "accessibility": {
+    "skipMain": "Skip to content"
   }
 }

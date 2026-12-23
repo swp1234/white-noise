@@ -93,7 +93,8 @@
     "stressCheck": "Test de stress",
     "pomodoroTimer": "Minuteur Pomodoro",
     "hspTest": "Test HSP",
-    "futureSelf": "Moi futur"
+    "futureSelf": "Moi futur",
+    "FutureSelfName": "10 Ans Plus Tard"
   },
   "promo": {
     "detox": "Utiliser avec la Détox Digitale"
@@ -136,5 +137,8 @@
     "book2Desc": "Cal Newport • Bâtir des sessions d’attention profonde avec un fond sonore stable.",
     "readPill": "Voir le livre ↗",
     "disclosure": "Liens affiliés : en tant que Partenaire Amazon, DopaBrain réalise un bénéfice sur les achats remplissant les conditions requises, sans surcoût pour vous."
+  },
+  "accessibility": {
+    "skipMain": "Aller au contenu"
   }
 }

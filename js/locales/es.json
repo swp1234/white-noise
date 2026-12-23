@@ -93,7 +93,8 @@
     "stressCheck": "Test de estrés",
     "pomodoroTimer": "Temporizador Pomodoro",
     "hspTest": "Test HSP",
-    "futureSelf": "Mi yo futuro"
+    "futureSelf": "Mi yo futuro",
+    "FutureSelfName": "10 Años en el Futuro"
   },
   "promo": {
     "detox": "Usar junto con Desintoxicación Digital"
@@ -136,5 +137,8 @@
     "book2Desc": "Cal Newport • Hábitos de atención profunda combinados con paisaje sonoro continuo.",
     "readPill": "Ver libro ↗",
     "disclosure": "Aviso de afiliación: como afiliado de Amazon, DopaBrain gana una comisión por las compras que cumplen los requisitos, sin coste adicional para ti."
+  },
+  "accessibility": {
+    "skipMain": "Saltar al contenido"
   }
 }

@@ -93,7 +93,8 @@
     "stressCheck": "Stresstest",
     "pomodoroTimer": "Pomodoro-Timer",
     "hspTest": "HSP-Test",
-    "futureSelf": "Zukunfts-Ich"
+    "futureSelf": "Zukunfts-Ich",
+    "FutureSelfName": "In 10 Jahren"
   },
   "promo": {
     "detox": "Zusammen mit Digitalem Detox nutzen"
@@ -136,5 +137,8 @@
     "book2Desc": "Cal Newport • Ablenkungsfreie Fokusblöcke unterstützt durch akustisches Masking.",
     "readPill": "Ansehen ↗",
     "disclosure": "Hinweis zu Affiliate-Links: Als Amazon-Partner verdient DopaBrain an qualifizierten Käufen, ohne Mehrkosten für dich."
+  },
+  "accessibility": {
+    "skipMain": "Zum Inhalt springen"
   }
 }

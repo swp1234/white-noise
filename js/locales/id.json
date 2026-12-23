@@ -93,7 +93,8 @@
     "stressCheck": "Cek stres",
     "pomodoroTimer": "Timer Pomodoro",
     "hspTest": "Tes HSP",
-    "futureSelf": "Diri Masa Depan"
+    "futureSelf": "Diri Masa Depan",
+    "FutureSelfName": "10 Tahun Kemudian"
   },
   "promo": {
     "detox": "Gunakan bersama Detoks Digital"
@@ -136,5 +137,8 @@
     "book2Desc": "Membangun fokus tanpa gangguan dengan rutinitas audio ambien yang konsisten.",
     "readPill": "Lihat Buku ↗",
     "disclosure": "Info afiliasi: sebagai Associate Amazon, DopaBrain memperoleh komisi dari pembelian yang memenuhi syarat, tanpa biaya tambahan untuk Anda."
+  },
+  "accessibility": {
+    "skipMain": "Langsung ke konten"
   }
 }
