@@ -1,4 +1,4 @@
-const CACHE_NAME = 'white-noise-v6-storycard-bridge225-pngld-viral1';
+const CACHE_NAME = 'white-noise-v7-rest-theme';
 const urlsToCache = [
   './',
   './index.html',
