@@ -1,4 +1,4 @@
-const CACHE_NAME = 'white-noise-v11-rest-theme';
+const CACHE_NAME = 'white-noise-v12-rest-theme';
 const urlsToCache = [
   './',
   './index.html',
